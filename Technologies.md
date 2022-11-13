@@ -2,7 +2,7 @@
 
 ## Technologies used in project
 
-- **[JavaScript]()**
+- **[JavaScript](https://www.ecma-international.org/publications-and-standards/standards/ecma-262/)**
 - **[TypeScript](https://www.typescriptlang.org/)**
 - **[React](https://reactjs.org/)**
 - **[HTML](https://www.w3.org/html/)**
