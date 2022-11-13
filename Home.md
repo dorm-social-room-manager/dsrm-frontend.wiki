@@ -2,7 +2,7 @@
 
 ## Motivation
 
-In the dormitories, it is possible to rent rooms like billiard, ping-pong, gym, laundry…. There are problems with key synchronization, information about who occupied the room for how long, etc.. . In some dormitories students can find some solutions, but these systems are old and not updated, what makes them inaccessible for students. So, we would like to build a system that could be integrated by any dorm and make it accessible for students to make their lives easier.
+In the dormitories, it is possible to rent rooms (e.g. billiard, ping-pong, gym, laundry…). Usually, this is managed face to face, so it leads to many problems. For example, students who want to rent one of the rooms very often have a difficulty with locating the person who has the key, check room availability, etc…. In some dormitories, students have some solutions, but these systems are old and outdated. This makes them inaccessible and hard to use for students. So, we would like to build a system that could be easily integrated and managed by any dorm to simplify students life.
 
 ## Features
 
