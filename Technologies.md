@@ -51,3 +51,8 @@
 
 - User friendly CSS basics course ***[web.dev - Learn CSS](https://web.dev/learn/css/)***
 - Learn CSS from MDN ***[Learn to style HTML using CSS](https://developer.mozilla.org/en-US/docs/Learn/CSS)***
+
+### REST
+
+- Series of videos explaining base concepts of REST API's ***[Kurs REST API od podstaw](https://www.youtube.com/watch?v=P9b8-BrWdYs&list=PLjHmWifVUNMLjh1nP3p-U0VYrk_9aXVjE)***
+- REST API's good practices ***[Allegro REST API Guidelines](https://allegro-restapi-guideline.readthedocs.io/en/latest/)***
