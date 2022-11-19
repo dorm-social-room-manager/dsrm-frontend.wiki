@@ -6,7 +6,7 @@
 - **[TypeScript](https://www.typescriptlang.org/)**
 - **[React](https://reactjs.org/)**
 - **[HTML](https://www.w3.org/html/)**
-- **[CSS](https://www.w3.org/Style/CSS/)**
+- **[SCSS](https://sass-lang.com/)**
 - **[Mocha](https://mochajs.org/)**
 - **[Chai](https://www.chaijs.com/)**
 - **[Sinon](https://sinonjs.org/)**
