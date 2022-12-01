@@ -12,9 +12,10 @@
 - **[Chai](https://www.chaijs.com/)**
 - **[Sinon](https://sinonjs.org/)**
 - **[Istanbul](https://istanbul.js.org/)**
-- **[Webpack](https://webpack.js.org/)**
+- **[Vite](https://vitejs.dev/)**
 - **[SWC](https://swc.rs/)**
 - **[Eslint](https://eslint.org/)**
+- **[Stylelint](https://stylelint.io/)**
 - **[Prettier](https://prettier.io/)**
 - **[npm](https://www.npmjs.com/)**
 
