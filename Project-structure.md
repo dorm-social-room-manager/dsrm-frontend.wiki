@@ -1,5 +1,45 @@
-## High-level directories
+## Directories structure
 
-## Directories Meaning
+```bash
+.
+├── dist
+├── git-hooks
+├── public
+└── src
+    ├── common
+    │   ├── CONSTANTS.ts
+    │   ├── hooks
+    │   ├── types
+    │   └── utils
+    ├── components
+    ├── errors
+    ├── services
+    ├── templates
+    └── views
+```
 
-## Files meaning
+### ***dist/***
+
+### ***git-hooks/***
+
+### ***public/***
+
+### ***src/common/***
+
+### ***src/common/CONSTANTS.ts***
+
+### ***src/common/hooks***
+
+### ***src/common/types***
+
+### ***src/common/utils***
+
+### ***src/components***
+
+### ***src/errors***
+
+### ***src/services***
+
+### ***src/templates***
+
+### ***src/views***
