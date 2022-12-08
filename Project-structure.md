@@ -37,11 +37,13 @@ common
 └── utils
 ```
 
-Directory contains all constant variables, types, typeguards, utils and hooks that should be available across whole application
+Directory contains all constant variables, types, typeguards, utils and hooks that should be available across whole
+application
 
 ### ***src/common/CONSTANTS.ts***
 
-In this file, we should put all constants variables that keep some meaning full data that doesn't change and can be potentially be usefully across whole application 
+In this file, we should put all constants variables that keep some meaning full data that doesn't change and can be
+potentially be usefully across whole application
 
 ### ***src/common/hooks***
 
@@ -61,7 +63,8 @@ typeguards
 └── isNullOrUndefined.ts
 ```
 
-Directory contains all function that can guarantee variable type that can be sued across whole application. For example: `isDefined` `isNullOrUndefined`
+Directory contains all function that can guarantee variable type that can be sued across whole application. For
+example: `isDefined` `isNullOrUndefined`
 
 ### ***src/common/types***
 
@@ -93,7 +96,8 @@ components
     └── ComponentA.types.ts
 ```
 
-Directory contains all components that can be used in ***templates** ***views*** or another components. Single component should have:
+Directory contains all components that can be used in ***templates** ***views*** or another components. Single component
+should have:
 
 - **`[ComponentName].tsx`** → template and component logic
 - **`[ComponentName].module.scss`** → component scoped styles
@@ -120,7 +124,11 @@ services
     └── ServiceA.types.ts
 ```
 
-Directory contains all services that can be sued across the entire application. For example: **`FilterService`**, **`SortService`**
+Directory contains all services that can be sued across the entire application. For example: **`FilterService`**
+, **`SortService`**
+
+- **`[ServiceName].ts`** → core logic of the service
+- **`[ServiceName].types.ts`** → all associated types with service
 
 ## ***src/templates***
 
@@ -132,7 +140,12 @@ templates
     └── Footer.types.ts
 ```
 
-Directory contains all template components that can be used in many pages. For example **`Footer`** and **`Header`** can be common for Dashboard, Reservation...
+Directory contains all template components that can be used in many pages. For example **`Footer`** and **`Header`** can
+be common for Dashboard, Reservation...
+
+- **`[TemplateComponentName].tsx`** → template and template-component logic
+- **`[TemplateComponentName].module.scss`** → template-component scoped styles
+- **`[TemplateComponentName].types.ts`** → all associated types with template-component
 
 ## ***src/pages***
 
@@ -145,3 +158,7 @@ pages
 ```
 
 Directory contains all pages that can be navigated in the application
+
+- **`[PageName].tsx`** → template and page-component logic
+- **`[PageName].module.scss`** → page-component scoped styles
+- **`[PageName].types.ts`** → all associated types with page-component
