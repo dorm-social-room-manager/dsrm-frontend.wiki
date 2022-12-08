@@ -1,45 +1,147 @@
 ## Directories structure
 
-```bash
+```
 .
 ├── dist
 ├── git-hooks
 ├── public
 └── src
     ├── common
-    │   ├── CONSTANTS.ts
-    │   ├── hooks
-    │   ├── types
-    │   └── utils
     ├── components
     ├── errors
     ├── services
     ├── templates
-    └── views
+    └── pages
 ```
 
-### ***dist/***
+## ***dist/***
 
-### ***git-hooks/***
+Directory contains production version of the application
 
-### ***public/***
+## ***git-hooks/***
 
-### ***src/common/***
+Directory contains git-hooks scripts that are run on certain git lifecycles
+
+## ***public/***
+
+Directory contains public assets of the application, like images/global-styles...
+
+## ***src/common/***
+
+```
+common
+├── CONSTANTS.ts
+├── hooks
+├── typeguards
+├── types
+└── utils
+```
+
+Directory contains all constant variables, types, typeguards, utils and hooks that should be available across whole application
 
 ### ***src/common/CONSTANTS.ts***
 
+In this file, we should put all constants variables that keep some meaning full data that doesn't change and can be potentially be usefully across whole application 
+
 ### ***src/common/hooks***
+
+```
+hooks
+├── useKeyboardShortcats.ts
+└── useLocalStorage.ts
+```
+
+Directory contains all hooks that are generic and can be used in many components in this application
+
+### ***src/common/typeguards***
+
+```
+typeguards
+├── isDefined.ts
+└── isNullOrUndefined.ts
+```
+
+Directory contains all function that can guarantee variable type that can be sued across whole application. For example: `isDefined` `isNullOrUndefined`
 
 ### ***src/common/types***
 
+```
+types
+├── OptionalFields.ts
+└── RequiredFields.ts
+```
+
+Directory contains all common types that can be used across whole application
+
 ### ***src/common/utils***
 
-### ***src/components***
+```
+utils
+├── areObjectsWithSameKeyValues.ts
+└── distinctArray.ts
+```
 
-### ***src/errors***
+Directory contains all helper functions that can be used across whole application
 
-### ***src/services***
+## ***src/components***
 
-### ***src/templates***
+```
+components
+└── ComponentA
+    ├── ComponentA.module.scss
+    ├── ComponentA.tsx
+    └── ComponentA.types.ts
+```
 
-### ***src/views***
+Directory contains all components that can be used in ***templates** ***views*** or another components. Single component should have:
+
+- **`[ComponentName].tsx`** → template and component logic
+- **`[ComponentName].module.scss`** → component scoped styles
+- **`[ComponentName].types.ts`** → all associated types with component
+
+> In the feature we can think about splitting this directory into ***atoms***, ***molecules*** and ***organisms***
+
+## ***src/errors***
+
+```
+errors
+├── IncorrectBufferSizeError.ts
+└── ShouldNeverHappenError.ts
+```
+
+Directory contains all errors that can be found in application
+
+## ***src/services***
+
+```
+services
+└── ServiceA
+    ├── ServiceA.ts
+    └── ServiceA.types.ts
+```
+
+Directory contains all services that can be sued across the entire application. For example: **`FilterService`**, **`SortService`**
+
+## ***src/templates***
+
+```
+templates
+└── Footer
+    ├── Footer.module.scss
+    ├── Footer.tsx
+    └── Footer.types.ts
+```
+
+Directory contains all template components that can be used in many pages. For example **`Footer`** and **`Header`** can be common for Dashboard, Reservation...
+
+## ***src/pages***
+
+```
+pages
+└── LoginPage
+    ├── LoginPage.module.scss
+    ├── LoginPage.tsx
+    └── LoginPage.types.ts
+```
+
+Directory contains all pages that can be navigated in the application
