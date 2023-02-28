@@ -7,10 +7,6 @@
 ├── public
 └── src
     ├── common
-    ├── assets
-    ├── configs
-    ├── locales
-    ├── router
     ├── components
     ├── errors
     ├── services
@@ -95,6 +91,7 @@ Directory contains all helper functions that can be used across whole applicatio
 ```
 components
 └── ComponentA
+    ├── ComponentA.module.scss
     ├── ComponentA.tsx
     └── ComponentA.types.ts
 ```
@@ -103,6 +100,7 @@ Directory contains all components that can be used in ***templates** ***views***
 should have:
 
 - **`[ComponentName].tsx`** → template and component logic
+- **`[ComponentName].module.scss`** → component scoped styles
 - **`[ComponentName].types.ts`** → all associated types with component
 
 > In the feature we can think about splitting this directory into ***atoms***, ***molecules*** and ***organisms***
@@ -137,6 +135,7 @@ Directory contains all services that can be sued across the entire application. 
 ```
 templates
 └── Footer
+    ├── Footer.module.scss
     ├── Footer.tsx
     └── Footer.types.ts
 ```
@@ -145,22 +144,21 @@ Directory contains all template components that can be used in many pages. For e
 be common for Dashboard, Reservation...
 
 - **`[TemplateComponentName].tsx`** → template and template-component logic
+- **`[TemplateComponentName].module.scss`** → template-component scoped styles
 - **`[TemplateComponentName].types.ts`** → all associated types with template-component
 
 ## ***src/pages***
 
 ```
 pages
-└── ShopsPgae
-    ├── ShopsListPgae
-    │   ├── ShopsListPgae.tsx
-    │   └── ShopsListPgae.types.ts
-    └── ShopDetailsPage
-        ├── ShopDetailsPage.tsx
-        └── ShopDetailsPage.types.ts
+└── LoginPage
+    ├── LoginPage.module.scss
+    ├── LoginPage.tsx
+    └── LoginPage.types.ts
 ```
 
 Directory contains all pages that can be navigated in the application
 
 - **`[PageName].tsx`** → template and page-component logic
+- **`[PageName].module.scss`** → page-component scoped styles
 - **`[PageName].types.ts`** → all associated types with page-component
